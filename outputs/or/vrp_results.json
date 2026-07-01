@@ -76,28 +76,28 @@
         "waktu_mulai_masak": "04:44 WIB",
         "rute_kendaraan": [
             {
-                "vehicle_id": 1,
-                "rute": "Dapur Sentral 2 -> SDN KUTISARI I -> SDN KENDANGSARI II/277 -> Dapur Sentral 2",
-                "muatan_porsi": 848,
-                "waktu_tempuh_menit": 0
-            },
-            {
-                "vehicle_id": 2,
-                "rute": "Dapur Sentral 2 -> SD NEGERI KUTISARI II 269 SURABAYA -> SDN TENGGILIS MEJOYO I -> Dapur Sentral 2",
-                "muatan_porsi": 839,
-                "waktu_tempuh_menit": 0
+                "vehicle_id": 3,
+                "rute": "Dapur Sentral 2 -> SD NEGERI BENDUL MERISI 408 -> Dapur Sentral 2",
+                "muatan_porsi": 351,
+                "waktu_tempuh_menit": 28
             },
             {
                 "vehicle_id": 4,
-                "rute": "Dapur Sentral 2 -> SD NEGERI BENDUL MERISI 408 -> SDN SIDOSERMO I /427 -> Dapur Sentral 2",
-                "muatan_porsi": 758,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 2 -> SD NEGERI KUTISARI II 269 SURABAYA -> SDN KUTISARI I -> Dapur Sentral 2",
+                "muatan_porsi": 806,
+                "waktu_tempuh_menit": 49
             },
             {
                 "vehicle_id": 5,
-                "rute": "Dapur Sentral 2 -> SD NEGERI KENDANGSARI I/276 -> Dapur Sentral 2",
-                "muatan_porsi": 438,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 2 -> SDN SIDOSERMO I /427 -> SDN TENGGILIS MEJOYO I -> Dapur Sentral 2",
+                "muatan_porsi": 848,
+                "waktu_tempuh_menit": 45
+            },
+            {
+                "vehicle_id": 6,
+                "rute": "Dapur Sentral 2 -> SD NEGERI KENDANGSARI I/276 -> SDN KENDANGSARI II/277 -> Dapur Sentral 2",
+                "muatan_porsi": 878,
+                "waktu_tempuh_menit": 43
             }
         ]
     },
@@ -228,28 +228,28 @@
         "waktu_mulai_masak": "04:42 WIB",
         "rute_kendaraan": [
             {
-                "vehicle_id": 1,
-                "rute": "Dapur Sentral 7 -> SDN KARAH I -> Dapur Sentral 7",
-                "muatan_porsi": 424,
-                "waktu_tempuh_menit": 0
-            },
-            {
-                "vehicle_id": 2,
-                "rute": "Dapur Sentral 7 -> SD NEGERI SAWUNGGALING VIII389 -> SDN GUNUNGSARI III / 531 -> Dapur Sentral 7",
-                "muatan_porsi": 825,
-                "waktu_tempuh_menit": 0
-            },
-            {
                 "vehicle_id": 3,
-                "rute": "Dapur Sentral 7 -> SD NEGERI GUNUNGSARI II 485 -> SDN GUNUNGSARI I -> Dapur Sentral 7",
-                "muatan_porsi": 852,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 7 -> SDN GUNUNGSARI I -> Dapur Sentral 7",
+                "muatan_porsi": 431,
+                "waktu_tempuh_menit": 24
             },
             {
                 "vehicle_id": 4,
                 "rute": "Dapur Sentral 7 -> SDN KETINTANG I/409 -> SDN WONOKROMO I / 390 -> Dapur Sentral 7",
                 "muatan_porsi": 799,
-                "waktu_tempuh_menit": 0
+                "waktu_tempuh_menit": 48
+            },
+            {
+                "vehicle_id": 5,
+                "rute": "Dapur Sentral 7 -> SD NEGERI GUNUNGSARI II 485 -> SDN KARAH I -> Dapur Sentral 7",
+                "muatan_porsi": 845,
+                "waktu_tempuh_menit": 44
+            },
+            {
+                "vehicle_id": 6,
+                "rute": "Dapur Sentral 7 -> SDN GUNUNGSARI III / 531 -> SD NEGERI SAWUNGGALING VIII389 -> Dapur Sentral 7",
+                "muatan_porsi": 825,
+                "waktu_tempuh_menit": 43
             }
         ]
     },
@@ -262,28 +262,28 @@
         "waktu_mulai_masak": "04:39 WIB",
         "rute_kendaraan": [
             {
-                "vehicle_id": 1,
-                "rute": "Dapur Sentral 8 -> SDN LIDAH KULON I/464 -> SDN LIDAH KULON III/466 -> Dapur Sentral 8",
-                "muatan_porsi": 790,
-                "waktu_tempuh_menit": 0
-            },
-            {
-                "vehicle_id": 2,
-                "rute": "Dapur Sentral 8 -> SD NEGERI MADE I NO. 475 -> Dapur Sentral 8",
-                "muatan_porsi": 431,
-                "waktu_tempuh_menit": 0
+                "vehicle_id": 3,
+                "rute": "Dapur Sentral 8 -> SDN LAKARSANTRI III/474 -> SD NEGERI MADE I NO. 475 -> Dapur Sentral 8",
+                "muatan_porsi": 843,
+                "waktu_tempuh_menit": 54
             },
             {
                 "vehicle_id": 4,
-                "rute": "Dapur Sentral 8 -> SDN LAKARSANTRI III/474 -> SD NEGERI LAKARSANTRI II 473 -> Dapur Sentral 8",
-                "muatan_porsi": 850,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 8 -> SDN LIDAH KULON I/464 -> SDN LIDAH KULON III/466 -> Dapur Sentral 8",
+                "muatan_porsi": 790,
+                "waktu_tempuh_menit": 49
+            },
+            {
+                "vehicle_id": 5,
+                "rute": "Dapur Sentral 8 -> SDN JERUK I/469 -> Dapur Sentral 8",
+                "muatan_porsi": 437,
+                "waktu_tempuh_menit": 24
             },
             {
                 "vehicle_id": 6,
-                "rute": "Dapur Sentral 8 -> SDN JERUK I/469 -> SD NEGERI LAKARSANTRI I 472 -> Dapur Sentral 8",
-                "muatan_porsi": 851,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 8 -> SD NEGERI LAKARSANTRI II 473 -> SD NEGERI LAKARSANTRI I 472 -> Dapur Sentral 8",
+                "muatan_porsi": 852,
+                "waktu_tempuh_menit": 46
             }
         ]
     },
@@ -296,28 +296,28 @@
         "waktu_mulai_masak": "04:46 WIB",
         "rute_kendaraan": [
             {
-                "vehicle_id": 1,
-                "rute": "Dapur Sentral 9 -> SDN BENOWO I -> SDN ROMOKALISARI II -> Dapur Sentral 9",
-                "muatan_porsi": 809,
-                "waktu_tempuh_menit": 0
-            },
-            {
                 "vehicle_id": 3,
-                "rute": "Dapur Sentral 9 -> SD NEGERI ROMOKALISARI 132 SURABAYA -> SDN BABAT JERAWAT I -> Dapur Sentral 9",
-                "muatan_porsi": 839,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 9 -> SD NEGERI ROMOKALISARI 132 SURABAYA -> SDN ROMOKALISARI II -> Dapur Sentral 9",
+                "muatan_porsi": 827,
+                "waktu_tempuh_menit": 63
             },
             {
                 "vehicle_id": 4,
-                "rute": "Dapur Sentral 9 -> SD NEGERI PAKAL I -> Dapur Sentral 9",
-                "muatan_porsi": 445,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 9 -> SDN SUMBEREJO II -> Dapur Sentral 9",
+                "muatan_porsi": 389,
+                "waktu_tempuh_menit": 30
             },
             {
                 "vehicle_id": 5,
-                "rute": "Dapur Sentral 9 -> SDN SUMBEREJO II -> SDN BENOWO III/126 -> Dapur Sentral 9",
-                "muatan_porsi": 771,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 9 -> SDN BENOWO III/126 -> SDN BENOWO I -> Dapur Sentral 9",
+                "muatan_porsi": 783,
+                "waktu_tempuh_menit": 51
+            },
+            {
+                "vehicle_id": 6,
+                "rute": "Dapur Sentral 9 -> SDN BABAT JERAWAT I -> SD NEGERI PAKAL I -> Dapur Sentral 9",
+                "muatan_porsi": 865,
+                "waktu_tempuh_menit": 49
             }
         ]
     },
@@ -330,28 +330,28 @@
         "waktu_mulai_masak": "05:03 WIB",
         "rute_kendaraan": [
             {
-                "vehicle_id": 1,
-                "rute": "Dapur Sentral 10 -> SD NEGERI KENDANGSARI IV -> SDN RUNGKUT KIDUL I /267 -> Dapur Sentral 10",
-                "muatan_porsi": 752,
-                "waktu_tempuh_menit": 0
-            },
-            {
-                "vehicle_id": 2,
+                "vehicle_id": 3,
                 "rute": "Dapur Sentral 10 -> SDN KEDUNG BARUK I /275 -> Dapur Sentral 10",
                 "muatan_porsi": 413,
-                "waktu_tempuh_menit": 0
-            },
-            {
-                "vehicle_id": 3,
-                "rute": "Dapur Sentral 10 -> SDN Panjang Jiwo I/265 -> SD NEGERI MENUR PUMPUNGAN IV236 -> Dapur Sentral 10",
-                "muatan_porsi": 744,
-                "waktu_tempuh_menit": 0
+                "waktu_tempuh_menit": 26
             },
             {
                 "vehicle_id": 4,
-                "rute": "Dapur Sentral 10 -> SD NEGERI KENDANGSARI III -> SDN KALIRUNGKUT I /264 -> Dapur Sentral 10",
+                "rute": "Dapur Sentral 10 -> SDN Panjang Jiwo I/265 -> SD NEGERI MENUR PUMPUNGAN IV236 -> Dapur Sentral 10",
+                "muatan_porsi": 744,
+                "waktu_tempuh_menit": 50
+            },
+            {
+                "vehicle_id": 5,
+                "rute": "Dapur Sentral 10 -> SDN KALIRUNGKUT I /264 -> SD NEGERI KENDANGSARI III -> Dapur Sentral 10",
                 "muatan_porsi": 811,
-                "waktu_tempuh_menit": 0
+                "waktu_tempuh_menit": 46
+            },
+            {
+                "vehicle_id": 6,
+                "rute": "Dapur Sentral 10 -> SD NEGERI KENDANGSARI IV -> SDN RUNGKUT KIDUL I /267 -> Dapur Sentral 10",
+                "muatan_porsi": 752,
+                "waktu_tempuh_menit": 48
             }
         ]
     },
@@ -364,28 +364,28 @@
         "waktu_mulai_masak": "04:41 WIB",
         "rute_kendaraan": [
             {
-                "vehicle_id": 2,
-                "rute": "Dapur Sentral 11 -> SDN KLAMPIS NGASEM III /512 -> SDN KLAMPIS NGASEM V/230 -> Dapur Sentral 11",
-                "muatan_porsi": 841,
-                "waktu_tempuh_menit": 0
-            },
-            {
                 "vehicle_id": 3,
-                "rute": "Dapur Sentral 11 -> SD NEGERI AIRLANGGA III 200 -> Dapur Sentral 11",
-                "muatan_porsi": 427,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 11 -> SDN KLAMPIS NGASEM III /512 -> Dapur Sentral 11",
+                "muatan_porsi": 439,
+                "waktu_tempuh_menit": 24
             },
             {
                 "vehicle_id": 4,
-                "rute": "Dapur Sentral 11 -> SDN MOJO III / 222 -> SDN KERTAJAYA I / 207 -> Dapur Sentral 11",
-                "muatan_porsi": 815,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 11 -> SD NEGERI MANYAR SABRANGAN II231 -> SDN KLAMPIS NGASEM V/230 -> Dapur Sentral 11",
+                "muatan_porsi": 822,
+                "waktu_tempuh_menit": 47
             },
             {
                 "vehicle_id": 5,
-                "rute": "Dapur Sentral 11 -> SDN KERTAJAYA V / 211 -> SD NEGERI MANYAR SABRANGAN II231 -> Dapur Sentral 11",
-                "muatan_porsi": 823,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 11 -> SDN KERTAJAYA I / 207 -> SDN KERTAJAYA V / 211 -> Dapur Sentral 11",
+                "muatan_porsi": 806,
+                "waktu_tempuh_menit": 47
+            },
+            {
+                "vehicle_id": 6,
+                "rute": "Dapur Sentral 11 -> SDN MOJO III / 222 -> SD NEGERI AIRLANGGA III 200 -> Dapur Sentral 11",
+                "muatan_porsi": 839,
+                "waktu_tempuh_menit": 45
             }
         ]
     },
@@ -398,28 +398,28 @@
         "waktu_mulai_masak": "05:09 WIB",
         "rute_kendaraan": [
             {
-                "vehicle_id": 1,
-                "rute": "Dapur Sentral 12 -> SD NEGERI SULUNG -> SDN BUBUTAN IV -> Dapur Sentral 12",
-                "muatan_porsi": 749,
-                "waktu_tempuh_menit": 0
-            },
-            {
                 "vehicle_id": 2,
-                "rute": "Dapur Sentral 12 -> SDN KREMBANGAN SELATAN I -> SD NEGERI KREMBANGAN SELATAN VII18 -> Dapur Sentral 12",
-                "muatan_porsi": 783,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 12 -> SD NEGERI SULUNG -> SDN KAPASARI V/ 296 -> Dapur Sentral 12",
+                "muatan_porsi": 723,
+                "waktu_tempuh_menit": 48
             },
             {
                 "vehicle_id": 3,
-                "rute": "Dapur Sentral 12 -> SDN BUBUTAN II / 70 -> SDN KAPASARI V/ 296 -> Dapur Sentral 12",
-                "muatan_porsi": 748,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 12 -> SD NEGERI KREMBANGAN SELATAN VII18 -> SDN KREMBANGAN SELATAN I -> Dapur Sentral 12",
+                "muatan_porsi": 783,
+                "waktu_tempuh_menit": 47
+            },
+            {
+                "vehicle_id": 4,
+                "rute": "Dapur Sentral 12 -> SDN BUBUTAN IV -> SDN BUBUTAN II / 70 -> Dapur Sentral 12",
+                "muatan_porsi": 774,
+                "waktu_tempuh_menit": 45
             },
             {
                 "vehicle_id": 5,
                 "rute": "Dapur Sentral 12 -> SDN KREMBANGAN SELATAN III -> Dapur Sentral 12",
                 "muatan_porsi": 387,
-                "waktu_tempuh_menit": 0
+                "waktu_tempuh_menit": 22
             }
         ]
     },
@@ -432,22 +432,22 @@
         "waktu_mulai_masak": "05:29 WIB",
         "rute_kendaraan": [
             {
-                "vehicle_id": 1,
+                "vehicle_id": 3,
                 "rute": "Dapur Sentral 13 -> SDN KARANG PILANG I -> SDN BALAS KLUMPRIK I/434 -> Dapur Sentral 13",
                 "muatan_porsi": 810,
-                "waktu_tempuh_menit": 0
+                "waktu_tempuh_menit": 50
             },
             {
-                "vehicle_id": 2,
-                "rute": "Dapur Sentral 13 -> SDN KEBRAON II / 437 -> SDN KEBONSARI I / 414 -> Dapur Sentral 13",
-                "muatan_porsi": 801,
-                "waktu_tempuh_menit": 0
+                "vehicle_id": 4,
+                "rute": "Dapur Sentral 13 -> SDN PAGESANGAN -> SDN KEBONSARI I / 414 -> Dapur Sentral 13",
+                "muatan_porsi": 886,
+                "waktu_tempuh_menit": 48
             },
             {
-                "vehicle_id": 3,
-                "rute": "Dapur Sentral 13 -> SDN PAGESANGAN -> SDN KEBRAON I/436 -> Dapur Sentral 13",
-                "muatan_porsi": 891,
-                "waktu_tempuh_menit": 0
+                "vehicle_id": 5,
+                "rute": "Dapur Sentral 13 -> SDN KEBRAON II / 437 -> SDN KEBRAON I/436 -> Dapur Sentral 13",
+                "muatan_porsi": 806,
+                "waktu_tempuh_menit": 43
             }
         ]
     },
@@ -460,28 +460,28 @@
         "waktu_mulai_masak": "04:54 WIB",
         "rute_kendaraan": [
             {
-                "vehicle_id": 2,
-                "rute": "Dapur Sentral 14 -> SDN GADING IV -> SD NEGERI GADING III-179 -> Dapur Sentral 14",
-                "muatan_porsi": 772,
-                "waktu_tempuh_menit": 0
-            },
-            {
                 "vehicle_id": 3,
-                "rute": "Dapur Sentral 14 -> SD NEGERI GADING V -> SDN GADING VII -> Dapur Sentral 14",
-                "muatan_porsi": 844,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 14 -> SDN TANAH KALI KEDINDING II -> SDN TANAH KALI KEDINDING V -> Dapur Sentral 14",
+                "muatan_porsi": 801,
+                "waktu_tempuh_menit": 47
             },
             {
                 "vehicle_id": 4,
-                "rute": "Dapur Sentral 14 -> SDN TANAH KALI KEDINDING V -> SDN TANAH KALI KEDINDING II -> Dapur Sentral 14",
-                "muatan_porsi": 801,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 14 -> SDN GADING VII -> SD NEGERI GADING V -> Dapur Sentral 14",
+                "muatan_porsi": 844,
+                "waktu_tempuh_menit": 45
             },
             {
                 "vehicle_id": 5,
-                "rute": "Dapur Sentral 14 -> SD NEGERI GADING I 177 -> Dapur Sentral 14",
-                "muatan_porsi": 377,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 14 -> SD NEGERI GADING I 177 -> SDN GADING IV -> Dapur Sentral 14",
+                "muatan_porsi": 756,
+                "waktu_tempuh_menit": 45
+            },
+            {
+                "vehicle_id": 6,
+                "rute": "Dapur Sentral 14 -> SD NEGERI GADING III-179 -> Dapur Sentral 14",
+                "muatan_porsi": 393,
+                "waktu_tempuh_menit": 24
             }
         ]
     },
@@ -494,28 +494,28 @@
         "waktu_mulai_masak": "04:43 WIB",
         "rute_kendaraan": [
             {
-                "vehicle_id": 1,
+                "vehicle_id": 3,
                 "rute": "Dapur Sentral 15 -> SDN MOROKREMBANGAN I -> Dapur Sentral 15",
                 "muatan_porsi": 447,
-                "waktu_tempuh_menit": 0
-            },
-            {
-                "vehicle_id": 2,
-                "rute": "Dapur Sentral 15 -> SDN KREMBANGAN SELATAN X -> SDN KREMBANGAN SELATAN IX NO. 20 -> Dapur Sentral 15",
-                "muatan_porsi": 791,
-                "waktu_tempuh_menit": 0
+                "waktu_tempuh_menit": 24
             },
             {
                 "vehicle_id": 4,
-                "rute": "Dapur Sentral 15 -> SDN PERAK BARAT IV / 04 -> SD NEGERI PERAK BARAT VI -> Dapur Sentral 15",
-                "muatan_porsi": 839,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 15 -> SDN KEMAYORAN I -> SDN KREMBANGAN SELATAN X -> Dapur Sentral 15",
+                "muatan_porsi": 823,
+                "waktu_tempuh_menit": 46
             },
             {
                 "vehicle_id": 5,
-                "rute": "Dapur Sentral 15 -> SDN KEMAYORAN I -> SD NEGERI KREMBANGAN UTARA I56 -> Dapur Sentral 15",
-                "muatan_porsi": 808,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 15 -> SDN KREMBANGAN SELATAN IX NO. 20 -> SD NEGERI KREMBANGAN UTARA I56 -> Dapur Sentral 15",
+                "muatan_porsi": 776,
+                "waktu_tempuh_menit": 45
+            },
+            {
+                "vehicle_id": 6,
+                "rute": "Dapur Sentral 15 -> SD NEGERI PERAK BARAT VI -> SDN PERAK BARAT IV / 04 -> Dapur Sentral 15",
+                "muatan_porsi": 839,
+                "waktu_tempuh_menit": 44
             }
         ]
     },
@@ -528,28 +528,28 @@
         "waktu_mulai_masak": "05:00 WIB",
         "rute_kendaraan": [
             {
-                "vehicle_id": 1,
-                "rute": "Dapur Sentral 16 -> SD NEGERI SUKOMANUNGGAL I105 -> SD NEGERI SUKOMANUNGGAL III107 -> Dapur Sentral 16",
-                "muatan_porsi": 769,
-                "waktu_tempuh_menit": 0
-            },
-            {
-                "vehicle_id": 2,
-                "rute": "Dapur Sentral 16 -> SDN BANYU URIP III/364 -> SDN SIMOMULYO IV/101 -> Dapur Sentral 16",
-                "muatan_porsi": 802,
-                "waktu_tempuh_menit": 0
-            },
-            {
                 "vehicle_id": 3,
-                "rute": "Dapur Sentral 16 -> SDN SIMOMULYO I -> SDN SIMOMULYO V/102 -> Dapur Sentral 16",
-                "muatan_porsi": 779,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 16 -> SDN BANYU URIP III/364 -> Dapur Sentral 16",
+                "muatan_porsi": 354,
+                "waktu_tempuh_menit": 28
+            },
+            {
+                "vehicle_id": 4,
+                "rute": "Dapur Sentral 16 -> SD NEGERI PETEMON XII -> SDN SIMOMULYO IV/101 -> Dapur Sentral 16",
+                "muatan_porsi": 844,
+                "waktu_tempuh_menit": 45
             },
             {
                 "vehicle_id": 5,
-                "rute": "Dapur Sentral 16 -> SD NEGERI PETEMON XII -> Dapur Sentral 16",
-                "muatan_porsi": 396,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 16 -> SD NEGERI SUKOMANUNGGAL III107 -> SD NEGERI SUKOMANUNGGAL I105 -> Dapur Sentral 16",
+                "muatan_porsi": 769,
+                "waktu_tempuh_menit": 47
+            },
+            {
+                "vehicle_id": 6,
+                "rute": "Dapur Sentral 16 -> SDN SIMOMULYO I -> SDN SIMOMULYO V/102 -> Dapur Sentral 16",
+                "muatan_porsi": 779,
+                "waktu_tempuh_menit": 44
             }
         ]
     },
@@ -562,28 +562,28 @@
         "waktu_mulai_masak": "04:40 WIB",
         "rute_kendaraan": [
             {
-                "vehicle_id": 1,
-                "rute": "Dapur Sentral 17 -> SDN WONOREJO III/314 -> SD NEGERI WONOREJO VI317 -> Dapur Sentral 17",
-                "muatan_porsi": 863,
-                "waktu_tempuh_menit": 0
-            },
-            {
                 "vehicle_id": 3,
-                "rute": "Dapur Sentral 17 -> SDN WONOREJO I/312 -> SD NEGERI DR. SUTOMO I -> Dapur Sentral 17",
-                "muatan_porsi": 826,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 17 -> SDN BANYU URIP IX /563 -> Dapur Sentral 17",
+                "muatan_porsi": 439,
+                "waktu_tempuh_menit": 24
             },
             {
                 "vehicle_id": 4,
-                "rute": "Dapur Sentral 17 -> SDN WONOREJO V/ 316 -> Dapur Sentral 17",
-                "muatan_porsi": 408,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 17 -> SD NEGERI WONOREJO VI317 -> SD NEGERI DR. SUTOMO I -> Dapur Sentral 17",
+                "muatan_porsi": 888,
+                "waktu_tempuh_menit": 44
             },
             {
                 "vehicle_id": 5,
-                "rute": "Dapur Sentral 17 -> SDN BANYU URIP IX /563 -> SDN KEDUNGDORO V/310 -> Dapur Sentral 17",
-                "muatan_porsi": 817,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 17 -> SDN WONOREJO V/ 316 -> SDN WONOREJO III/314 -> Dapur Sentral 17",
+                "muatan_porsi": 828,
+                "waktu_tempuh_menit": 43
+            },
+            {
+                "vehicle_id": 6,
+                "rute": "Dapur Sentral 17 -> SDN WONOREJO I/312 -> SDN KEDUNGDORO V/310 -> Dapur Sentral 17",
+                "muatan_porsi": 759,
+                "waktu_tempuh_menit": 44
             }
         ]
     },
@@ -596,28 +596,28 @@
         "waktu_mulai_masak": "04:42 WIB",
         "rute_kendaraan": [
             {
-                "vehicle_id": 1,
-                "rute": "Dapur Sentral 18 -> SDN WONOKUSUMO V / 44 -> SDN PERAK BARAT -> Dapur Sentral 18",
-                "muatan_porsi": 770,
-                "waktu_tempuh_menit": 0
-            },
-            {
-                "vehicle_id": 2,
-                "rute": "Dapur Sentral 18 -> SD NEGERI PERAK UTARA I58 -> SD NEGERI UJUNG IX 34 -> Dapur Sentral 18",
-                "muatan_porsi": 797,
-                "waktu_tempuh_menit": 0
+                "vehicle_id": 3,
+                "rute": "Dapur Sentral 18 -> SDN WONOKUSUMO V / 44 -> SD NEGERI UJUNG IX 34 -> Dapur Sentral 18",
+                "muatan_porsi": 712,
+                "waktu_tempuh_menit": 53
             },
             {
                 "vehicle_id": 4,
-                "rute": "Dapur Sentral 18 -> SDN UJUNG V / 30 -> SDN PERAK UTARA III / 60 -> Dapur Sentral 18",
-                "muatan_porsi": 875,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 18 -> SDN KREMBANGAN UTARA II/57 -> Dapur Sentral 18",
+                "muatan_porsi": 450,
+                "waktu_tempuh_menit": 24
             },
             {
                 "vehicle_id": 5,
-                "rute": "Dapur Sentral 18 -> SDN KREMBANGAN UTARA II/57 -> Dapur Sentral 18",
-                "muatan_porsi": 450,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 18 -> SD NEGERI PERAK UTARA I58 -> SDN PERAK UTARA III / 60 -> Dapur Sentral 18",
+                "muatan_porsi": 881,
+                "waktu_tempuh_menit": 46
+            },
+            {
+                "vehicle_id": 6,
+                "rute": "Dapur Sentral 18 -> SDN PERAK BARAT -> SDN UJUNG V / 30 -> Dapur Sentral 18",
+                "muatan_porsi": 849,
+                "waktu_tempuh_menit": 46
             }
         ]
     },
@@ -630,28 +630,28 @@
         "waktu_mulai_masak": "04:59 WIB",
         "rute_kendaraan": [
             {
-                "vehicle_id": 1,
-                "rute": "Dapur Sentral 19 -> SD NEGERI SEMOLOWARU I-261 -> SDN KLAMPIS NGASEM II/511 -> Dapur Sentral 19",
-                "muatan_porsi": 796,
-                "waktu_tempuh_menit": 0
-            },
-            {
-                "vehicle_id": 2,
-                "rute": "Dapur Sentral 19 -> SDN KLAMPIS NGASEM I/246 -> SD NEGERI KEPUTIH 245 -> Dapur Sentral 19",
-                "muatan_porsi": 751,
-                "waktu_tempuh_menit": 0
-            },
-            {
                 "vehicle_id": 3,
                 "rute": "Dapur Sentral 19 -> SD NEGERI SEMOLOWARU IV614 -> Dapur Sentral 19",
                 "muatan_porsi": 409,
-                "waktu_tempuh_menit": 0
+                "waktu_tempuh_menit": 24
             },
             {
                 "vehicle_id": 4,
-                "rute": "Dapur Sentral 19 -> SDN NGINDEN JANGKUNGAN I/247 -> SD NEGERI MEDOKAN SEMAMPIR I -> Dapur Sentral 19",
+                "rute": "Dapur Sentral 19 -> SD NEGERI MEDOKAN SEMAMPIR I -> SDN NGINDEN JANGKUNGAN I/247 -> Dapur Sentral 19",
                 "muatan_porsi": 800,
-                "waktu_tempuh_menit": 0
+                "waktu_tempuh_menit": 45
+            },
+            {
+                "vehicle_id": 5,
+                "rute": "Dapur Sentral 19 -> SDN KLAMPIS NGASEM I/246 -> SD NEGERI KEPUTIH 245 -> Dapur Sentral 19",
+                "muatan_porsi": 751,
+                "waktu_tempuh_menit": 47
+            },
+            {
+                "vehicle_id": 6,
+                "rute": "Dapur Sentral 19 -> SD NEGERI SEMOLOWARU I-261 -> SDN KLAMPIS NGASEM II/511 -> Dapur Sentral 19",
+                "muatan_porsi": 796,
+                "waktu_tempuh_menit": 45
             }
         ]
     },
@@ -664,16 +664,16 @@
         "waktu_mulai_masak": "08:17 WIB",
         "rute_kendaraan": [
             {
-                "vehicle_id": 2,
-                "rute": "Dapur Sentral 20 -> SD NEGERI BANGKINGAN II442 -> SD NEGERI SUMUR WELUT III 440 -> Dapur Sentral 20",
-                "muatan_porsi": 751,
-                "waktu_tempuh_menit": 0
+                "vehicle_id": 3,
+                "rute": "Dapur Sentral 20 -> SD NEGERI BANGKINGAN II442 -> Dapur Sentral 20",
+                "muatan_porsi": 394,
+                "waktu_tempuh_menit": 24
             },
             {
                 "vehicle_id": 4,
-                "rute": "Dapur Sentral 20 -> SD NEGERI SUMUR WELUT I 438 -> Dapur Sentral 20",
-                "muatan_porsi": 350,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 20 -> SD NEGERI SUMUR WELUT I 438 -> SD NEGERI SUMUR WELUT III 440 -> Dapur Sentral 20",
+                "muatan_porsi": 707,
+                "waktu_tempuh_menit": 44
             }
         ]
     },
@@ -686,28 +686,28 @@
         "waktu_mulai_masak": "04:32 WIB",
         "rute_kendaraan": [
             {
-                "vehicle_id": 1,
-                "rute": "Dapur Sentral 21 -> SDN DUKUH KUPANG II-489 -> SDN PUTAT JAYA II /378 -> Dapur Sentral 21",
-                "muatan_porsi": 837,
-                "waktu_tempuh_menit": 0
-            },
-            {
-                "vehicle_id": 2,
-                "rute": "Dapur Sentral 21 -> SDN DUKUH KUPANG V-534 -> SDN DUKUH KUPANG I / 488 -> Dapur Sentral 21",
-                "muatan_porsi": 870,
-                "waktu_tempuh_menit": 0
-            },
-            {
                 "vehicle_id": 3,
-                "rute": "Dapur Sentral 21 -> SD NEGERI PAKIS III370 -> SDN PAKIS VIII -> Dapur Sentral 21",
-                "muatan_porsi": 842,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 21 -> SDN DUKUH KUPANG I / 488 -> Dapur Sentral 21",
+                "muatan_porsi": 436,
+                "waktu_tempuh_menit": 24
+            },
+            {
+                "vehicle_id": 4,
+                "rute": "Dapur Sentral 21 -> SDN PAKIS VIII -> SDN DUKUH PAKIS I - 486 -> Dapur Sentral 21",
+                "muatan_porsi": 857,
+                "waktu_tempuh_menit": 48
             },
             {
                 "vehicle_id": 5,
-                "rute": "Dapur Sentral 21 -> SDN DUKUH PAKIS I - 486 -> Dapur Sentral 21",
-                "muatan_porsi": 429,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 21 -> SDN DUKUH KUPANG V-534 -> SDN DUKUH KUPANG II-489 -> Dapur Sentral 21",
+                "muatan_porsi": 845,
+                "waktu_tempuh_menit": 44
+            },
+            {
+                "vehicle_id": 6,
+                "rute": "Dapur Sentral 21 -> SD NEGERI PAKIS III370 -> SDN PUTAT JAYA II /378 -> Dapur Sentral 21",
+                "muatan_porsi": 840,
+                "waktu_tempuh_menit": 43
             }
         ]
     },
@@ -721,27 +721,27 @@
         "rute_kendaraan": [
             {
                 "vehicle_id": 1,
-                "rute": "Dapur Sentral 22 -> SDN DUKUH MENANGGAL I/424 -> Dapur Sentral 22",
-                "muatan_porsi": 373,
-                "waktu_tempuh_menit": 0
-            },
-            {
-                "vehicle_id": 2,
-                "rute": "Dapur Sentral 22 -> SDN SIWALANKERTO I -> SD NEGERI SIWALANKERTO II/419 -> Dapur Sentral 22",
-                "muatan_porsi": 753,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 22 -> SDN GAYUNGAN II/423 -> SDN KETINTANG IV/421 -> Dapur Sentral 22",
+                "muatan_porsi": 808,
+                "waktu_tempuh_menit": 47
             },
             {
                 "vehicle_id": 3,
-                "rute": "Dapur Sentral 22 -> SDN GAYUNGAN I /422 -> SDN MENANGGAL 601 -> Dapur Sentral 22",
-                "muatan_porsi": 731,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 22 -> SDN SIWALANKERTO I -> SD NEGERI SIWALANKERTO II/419 -> Dapur Sentral 22",
+                "muatan_porsi": 753,
+                "waktu_tempuh_menit": 46
+            },
+            {
+                "vehicle_id": 4,
+                "rute": "Dapur Sentral 22 -> SDN DUKUH MENANGGAL I/424 -> SDN MENANGGAL 601 -> Dapur Sentral 22",
+                "muatan_porsi": 752,
+                "waktu_tempuh_menit": 48
             },
             {
                 "vehicle_id": 5,
-                "rute": "Dapur Sentral 22 -> SDN GAYUNGAN II/423 -> SDN KETINTANG IV/421 -> Dapur Sentral 22",
-                "muatan_porsi": 808,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 22 -> SDN GAYUNGAN I /422 -> Dapur Sentral 22",
+                "muatan_porsi": 352,
+                "waktu_tempuh_menit": 22
             }
         ]
     },
@@ -754,28 +754,28 @@
         "waktu_mulai_masak": "05:12 WIB",
         "rute_kendaraan": [
             {
-                "vehicle_id": 1,
-                "rute": "Dapur Sentral 23 -> SDN DUPAK I -> SD NEGERI JEPARA I90 -> Dapur Sentral 23",
-                "muatan_porsi": 774,
-                "waktu_tempuh_menit": 0
-            },
-            {
                 "vehicle_id": 2,
-                "rute": "Dapur Sentral 23 -> SD NEGERI TEMBOK DUKUH -> SD NEGERI SAWAHAN IV343 -> Dapur Sentral 23",
-                "muatan_porsi": 703,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 23 -> SD NEGERI GREGES 129 -> Dapur Sentral 23",
+                "muatan_porsi": 446,
+                "waktu_tempuh_menit": 32
             },
             {
                 "vehicle_id": 3,
-                "rute": "Dapur Sentral 23 -> SD NEGERI GREGES 129 -> Dapur Sentral 23",
-                "muatan_porsi": 446,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 23 -> SD NEGERI TEMBOK DUKUH -> SD NEGERI SAWAHAN IV343 -> Dapur Sentral 23",
+                "muatan_porsi": 703,
+                "waktu_tempuh_menit": 51
+            },
+            {
+                "vehicle_id": 4,
+                "rute": "Dapur Sentral 23 -> SD NEGERI JEPARA I90 -> SDN DUPAK I -> Dapur Sentral 23",
+                "muatan_porsi": 774,
+                "waktu_tempuh_menit": 47
             },
             {
                 "vehicle_id": 5,
                 "rute": "Dapur Sentral 23 -> SD NEGERI ASEMROWO II 63 -> SD NEGERI ASEMROWO -> Dapur Sentral 23",
                 "muatan_porsi": 725,
-                "waktu_tempuh_menit": 0
+                "waktu_tempuh_menit": 45
             }
         ]
     },
@@ -788,28 +788,28 @@
         "waktu_mulai_masak": "04:42 WIB",
         "rute_kendaraan": [
             {
-                "vehicle_id": 1,
-                "rute": "Dapur Sentral 24 -> SDN PACARKEMBANG I/192 -> SDN PACARKELING IX/190 -> Dapur Sentral 24",
-                "muatan_porsi": 887,
-                "waktu_tempuh_menit": 0
-            },
-            {
-                "vehicle_id": 2,
-                "rute": "Dapur Sentral 24 -> SDN RANGKAH VI/168 -> SDN PLOSO V/176 -> Dapur Sentral 24",
-                "muatan_porsi": 845,
-                "waktu_tempuh_menit": 0
-            },
-            {
                 "vehicle_id": 3,
-                "rute": "Dapur Sentral 24 -> SDN TAMBAKSARI III/159 -> Dapur Sentral 24",
-                "muatan_porsi": 376,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 24 -> SDN PLOSO III NO.174 -> SDN PLOSO V/176 -> Dapur Sentral 24",
+                "muatan_porsi": 837,
+                "waktu_tempuh_menit": 46
             },
             {
                 "vehicle_id": 4,
-                "rute": "Dapur Sentral 24 -> SDN PLOSO I/172 -> SDN PLOSO III NO.174 -> Dapur Sentral 24",
-                "muatan_porsi": 787,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 24 -> SDN RANGKAH VI/168 -> SDN TAMBAKSARI III/159 -> Dapur Sentral 24",
+                "muatan_porsi": 795,
+                "waktu_tempuh_menit": 47
+            },
+            {
+                "vehicle_id": 5,
+                "rute": "Dapur Sentral 24 -> SDN PACARKEMBANG I/192 -> SDN PACARKELING IX/190 -> Dapur Sentral 24",
+                "muatan_porsi": 887,
+                "waktu_tempuh_menit": 44
+            },
+            {
+                "vehicle_id": 6,
+                "rute": "Dapur Sentral 24 -> SDN PLOSO I/172 -> Dapur Sentral 24",
+                "muatan_porsi": 376,
+                "waktu_tempuh_menit": 22
             }
         ]
     },
@@ -822,28 +822,28 @@
         "waktu_mulai_masak": "04:34 WIB",
         "rute_kendaraan": [
             {
-                "vehicle_id": 1,
+                "vehicle_id": 3,
                 "rute": "Dapur Sentral 25 -> SDN BALONGSARI I/500 -> SDN TANDES KIDUL I / 110 -> Dapur Sentral 25",
                 "muatan_porsi": 767,
-                "waktu_tempuh_menit": 0
-            },
-            {
-                "vehicle_id": 2,
-                "rute": "Dapur Sentral 25 -> SDN LONTAR II -> SD NEGERI GADEL II-577 -> Dapur Sentral 25",
-                "muatan_porsi": 717,
-                "waktu_tempuh_menit": 0
-            },
-            {
-                "vehicle_id": 3,
-                "rute": "Dapur Sentral 25 -> SD NEGERI MANUKAN WETAN IV616 -> SDN MANUKAN WETAN I /114 -> Dapur Sentral 25",
-                "muatan_porsi": 745,
-                "waktu_tempuh_menit": 0
+                "waktu_tempuh_menit": 47
             },
             {
                 "vehicle_id": 4,
-                "rute": "Dapur Sentral 25 -> SDN MANUKAN KULON -> SDN BIBIS 113 -> Dapur Sentral 25",
-                "muatan_porsi": 733,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 25 -> SD NEGERI GADEL II-577 -> SDN MANUKAN KULON -> Dapur Sentral 25",
+                "muatan_porsi": 713,
+                "waktu_tempuh_menit": 48
+            },
+            {
+                "vehicle_id": 5,
+                "rute": "Dapur Sentral 25 -> SDN BIBIS 113 -> SDN MANUKAN WETAN I /114 -> Dapur Sentral 25",
+                "muatan_porsi": 738,
+                "waktu_tempuh_menit": 44
+            },
+            {
+                "vehicle_id": 6,
+                "rute": "Dapur Sentral 25 -> SDN LONTAR II -> SD NEGERI MANUKAN WETAN IV616 -> Dapur Sentral 25",
+                "muatan_porsi": 744,
+                "waktu_tempuh_menit": 43
             }
         ]
     },
@@ -856,28 +856,28 @@
         "waktu_mulai_masak": "05:00 WIB",
         "rute_kendaraan": [
             {
-                "vehicle_id": 1,
-                "rute": "Dapur Sentral 26 -> SDN KEDURUS I -> Dapur Sentral 26",
-                "muatan_porsi": 421,
-                "waktu_tempuh_menit": 0
-            },
-            {
-                "vehicle_id": 2,
-                "rute": "Dapur Sentral 26 -> SDN WIYUNG I -> SDN KEDURUS III / 430 -> Dapur Sentral 26",
-                "muatan_porsi": 774,
-                "waktu_tempuh_menit": 0
+                "vehicle_id": 3,
+                "rute": "Dapur Sentral 26 -> SDN KEDURUS III / 430 -> Dapur Sentral 26",
+                "muatan_porsi": 410,
+                "waktu_tempuh_menit": 24
             },
             {
                 "vehicle_id": 4,
-                "rute": "Dapur Sentral 26 -> SDN JAJARTUNGGAL I / 450 -> SDN KETINTANG II/410 -> Dapur Sentral 26",
-                "muatan_porsi": 729,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 26 -> SDN JAJAR TUNGGAL III/452 -> SDN WIYUNG I -> Dapur Sentral 26",
+                "muatan_porsi": 754,
+                "waktu_tempuh_menit": 47
             },
             {
                 "vehicle_id": 5,
-                "rute": "Dapur Sentral 26 -> SDN JAJAR TUNGGAL III/452 -> SDN JAMBANGAN I -> Dapur Sentral 26",
-                "muatan_porsi": 826,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 26 -> SDN JAJARTUNGGAL I / 450 -> SDN KETINTANG II/410 -> Dapur Sentral 26",
+                "muatan_porsi": 729,
+                "waktu_tempuh_menit": 49
+            },
+            {
+                "vehicle_id": 6,
+                "rute": "Dapur Sentral 26 -> SDN KEDURUS I -> SDN JAMBANGAN I -> Dapur Sentral 26",
+                "muatan_porsi": 857,
+                "waktu_tempuh_menit": 44
             }
         ]
     },
@@ -890,28 +890,28 @@
         "waktu_mulai_masak": "04:48 WIB",
         "rute_kendaraan": [
             {
-                "vehicle_id": 1,
-                "rute": "Dapur Sentral 27 -> SD NEGERI SIMOLAWANG KIP/156 -> SDN SIDOTOPO WETAN V -> Dapur Sentral 27",
-                "muatan_porsi": 774,
-                "waktu_tempuh_menit": 0
-            },
-            {
-                "vehicle_id": 2,
-                "rute": "Dapur Sentral 27 -> SDN SIDOTOPO WETAN I -> SDN SIMOKERTO VI/139 -> Dapur Sentral 27",
-                "muatan_porsi": 801,
-                "waktu_tempuh_menit": 0
-            },
-            {
                 "vehicle_id": 3,
-                "rute": "Dapur Sentral 27 -> SD NEGERI SIDOTOPO WETAN IV 558 -> Dapur Sentral 27",
-                "muatan_porsi": 411,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 27 -> SD NEGERI SIDOTOPO WETAN IV 558 -> SDN WONOKUSUMO I / 40 -> Dapur Sentral 27",
+                "muatan_porsi": 819,
+                "waktu_tempuh_menit": 48
+            },
+            {
+                "vehicle_id": 4,
+                "rute": "Dapur Sentral 27 -> SD NEGERI SIMOLAWANG KIP/156 -> SDN SIMOKERTO VI/139 -> Dapur Sentral 27",
+                "muatan_porsi": 782,
+                "waktu_tempuh_menit": 46
             },
             {
                 "vehicle_id": 5,
-                "rute": "Dapur Sentral 27 -> SDN SIDOTOPO I -> SDN WONOKUSUMO I / 40 -> Dapur Sentral 27",
-                "muatan_porsi": 858,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 27 -> SDN SIDOTOPO I -> Dapur Sentral 27",
+                "muatan_porsi": 450,
+                "waktu_tempuh_menit": 22
+            },
+            {
+                "vehicle_id": 6,
+                "rute": "Dapur Sentral 27 -> SDN SIDOTOPO WETAN V -> SDN SIDOTOPO WETAN I -> Dapur Sentral 27",
+                "muatan_porsi": 793,
+                "waktu_tempuh_menit": 43
             }
         ]
     },
@@ -924,28 +924,28 @@
         "waktu_mulai_masak": "04:54 WIB",
         "rute_kendaraan": [
             {
-                "vehicle_id": 1,
-                "rute": "Dapur Sentral 28 -> SDN KALIRUNGKUT IV /580 -> SDN RUNGKUT KIDUL II /581 -> Dapur Sentral 28",
-                "muatan_porsi": 774,
-                "waktu_tempuh_menit": 0
-            },
-            {
-                "vehicle_id": 2,
-                "rute": "Dapur Sentral 28 -> SDN RUNGKUT MENANGGAL II/583 -> SDN RUNGKUT MENANGGAL I/582 -> Dapur Sentral 28",
-                "muatan_porsi": 775,
-                "waktu_tempuh_menit": 0
-            },
-            {
                 "vehicle_id": 3,
-                "rute": "Dapur Sentral 28 -> SDN GUNUNGANYAR TAMBAK / 628 -> SDN GUNUNGANYAR 273 -> Dapur Sentral 28",
-                "muatan_porsi": 838,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 28 -> SDN RUNGKUT MENANGGAL I/582 -> SDN RUNGKUT MENANGGAL II/583 -> Dapur Sentral 28",
+                "muatan_porsi": 775,
+                "waktu_tempuh_menit": 47
+            },
+            {
+                "vehicle_id": 4,
+                "rute": "Dapur Sentral 28 -> SDN GUNUNGANYAR TAMBAK / 628 -> SD NEGERI MEDOKAN AYU I -> Dapur Sentral 28",
+                "muatan_porsi": 840,
+                "waktu_tempuh_menit": 51
             },
             {
                 "vehicle_id": 5,
-                "rute": "Dapur Sentral 28 -> SD NEGERI MEDOKAN AYU I -> Dapur Sentral 28",
-                "muatan_porsi": 411,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 28 -> SDN RUNGKUT KIDUL II /581 -> SDN KALIRUNGKUT IV /580 -> Dapur Sentral 28",
+                "muatan_porsi": 774,
+                "waktu_tempuh_menit": 45
+            },
+            {
+                "vehicle_id": 6,
+                "rute": "Dapur Sentral 28 -> SDN GUNUNGANYAR 273 -> Dapur Sentral 28",
+                "muatan_porsi": 409,
+                "waktu_tempuh_menit": 22
             }
         ]
     },
@@ -958,28 +958,28 @@
         "waktu_mulai_masak": "04:57 WIB",
         "rute_kendaraan": [
             {
-                "vehicle_id": 1,
-                "rute": "Dapur Sentral 29 -> SDN BANYU URIP II / 363 -> Dapur Sentral 29",
-                "muatan_porsi": 350,
-                "waktu_tempuh_menit": 0
-            },
-            {
                 "vehicle_id": 3,
-                "rute": "Dapur Sentral 29 -> SD NEGERI PRADAH KALIKENDAL III530 -> SDN PRADAH KALIKENDAL I -> Dapur Sentral 29",
-                "muatan_porsi": 800,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 29 -> SDN DUKUH KUPANG III/490 -> SDN BANYU URIP II / 363 -> Dapur Sentral 29",
+                "muatan_porsi": 739,
+                "waktu_tempuh_menit": 53
             },
             {
                 "vehicle_id": 4,
-                "rute": "Dapur Sentral 29 -> SDN PUTAT GEDE I/94 -> SDN DUKUH KUPANG III/490 -> Dapur Sentral 29",
-                "muatan_porsi": 826,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 29 -> SDN PRADAH KALIKENDAL I -> SD NEGERI TANJUNGSARI 97 -> Dapur Sentral 29",
+                "muatan_porsi": 784,
+                "waktu_tempuh_menit": 48
             },
             {
                 "vehicle_id": 5,
-                "rute": "Dapur Sentral 29 -> SD NEGERI SONOKWIJENAN II96 -> SD NEGERI TANJUNGSARI 97 -> Dapur Sentral 29",
-                "muatan_porsi": 793,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 29 -> SDN PUTAT GEDE I/94 -> Dapur Sentral 29",
+                "muatan_porsi": 437,
+                "waktu_tempuh_menit": 24
+            },
+            {
+                "vehicle_id": 6,
+                "rute": "Dapur Sentral 29 -> SD NEGERI SONOKWIJENAN II96 -> SD NEGERI PRADAH KALIKENDAL III530 -> Dapur Sentral 29",
+                "muatan_porsi": 809,
+                "waktu_tempuh_menit": 43
             }
         ]
     },
@@ -992,22 +992,22 @@
         "waktu_mulai_masak": "06:32 WIB",
         "rute_kendaraan": [
             {
-                "vehicle_id": 1,
-                "rute": "Dapur Sentral 30 -> SDN PENJARINGANSARI I/271 -> SDN MENUR PUMPUNGAN -> Dapur Sentral 30",
-                "muatan_porsi": 801,
-                "waktu_tempuh_menit": 0
-            },
-            {
-                "vehicle_id": 2,
-                "rute": "Dapur Sentral 30 -> SDN MEDOKAN AYU II /615 -> SDN PENJARINGANSARI II/608 -> Dapur Sentral 30",
-                "muatan_porsi": 752,
-                "waktu_tempuh_menit": 0
+                "vehicle_id": 3,
+                "rute": "Dapur Sentral 30 -> SDN MENUR PUMPUNGAN -> Dapur Sentral 30",
+                "muatan_porsi": 351,
+                "waktu_tempuh_menit": 32
             },
             {
                 "vehicle_id": 4,
-                "rute": "Dapur Sentral 30 -> SDN WONOREJO 274 -> Dapur Sentral 30",
-                "muatan_porsi": 422,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 30 -> SDN WONOREJO 274 -> SDN MEDOKAN AYU II /615 -> Dapur Sentral 30",
+                "muatan_porsi": 774,
+                "waktu_tempuh_menit": 51
+            },
+            {
+                "vehicle_id": 5,
+                "rute": "Dapur Sentral 30 -> SDN PENJARINGANSARI I/271 -> SDN PENJARINGANSARI II/608 -> Dapur Sentral 30",
+                "muatan_porsi": 850,
+                "waktu_tempuh_menit": 45
             }
         ]
     },
@@ -1020,28 +1020,28 @@
         "waktu_mulai_masak": "04:58 WIB",
         "rute_kendaraan": [
             {
-                "vehicle_id": 1,
-                "rute": "Dapur Sentral 31 -> SD NEGERI BERINGIN 477 -> SD NEGERI KLAKAHREJO I578 -> Dapur Sentral 31",
-                "muatan_porsi": 796,
-                "waktu_tempuh_menit": 0
-            },
-            {
-                "vehicle_id": 2,
-                "rute": "Dapur Sentral 31 -> SD NEGERI SEMEMI II -> Dapur Sentral 31",
-                "muatan_porsi": 442,
-                "waktu_tempuh_menit": 0
+                "vehicle_id": 3,
+                "rute": "Dapur Sentral 31 -> SDN KANDANGAN II / 620 -> SDN BANJARSUGIHAN II / 117 -> Dapur Sentral 31",
+                "muatan_porsi": 723,
+                "waktu_tempuh_menit": 48
             },
             {
                 "vehicle_id": 4,
                 "rute": "Dapur Sentral 31 -> SD NEGERI SEMEMI I122 -> SD NEGERI BABAT JERAWAT II 498 -> Dapur Sentral 31",
                 "muatan_porsi": 798,
-                "waktu_tempuh_menit": 0
+                "waktu_tempuh_menit": 49
             },
             {
                 "vehicle_id": 5,
-                "rute": "Dapur Sentral 31 -> SDN KANDANGAN II / 620 -> SDN BANJARSUGIHAN II / 117 -> Dapur Sentral 31",
-                "muatan_porsi": 723,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 31 -> SD NEGERI BERINGIN 477 -> Dapur Sentral 31",
+                "muatan_porsi": 388,
+                "waktu_tempuh_menit": 24
+            },
+            {
+                "vehicle_id": 6,
+                "rute": "Dapur Sentral 31 -> SD NEGERI KLAKAHREJO I578 -> SD NEGERI SEMEMI II -> Dapur Sentral 31",
+                "muatan_porsi": 850,
+                "waktu_tempuh_menit": 43
             }
         ]
     },
@@ -1054,28 +1054,28 @@
         "waktu_mulai_masak": "05:07 WIB",
         "rute_kendaraan": [
             {
-                "vehicle_id": 1,
-                "rute": "Dapur Sentral 32 -> SD NEGERI TANAH KALIKEDINDING I 251 -> Dapur Sentral 32",
-                "muatan_porsi": 446,
-                "waktu_tempuh_menit": 0
-            },
-            {
                 "vehicle_id": 2,
-                "rute": "Dapur Sentral 32 -> SDN BULAK RUKEM I No. 258 -> SD NEGERI KENJERAN 248 -> Dapur Sentral 32",
-                "muatan_porsi": 753,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 32 -> SDN RANGKAH I -> SDN PEGIRIAN I / 47 -> Dapur Sentral 32",
+                "muatan_porsi": 703,
+                "waktu_tempuh_menit": 60
             },
             {
                 "vehicle_id": 3,
-                "rute": "Dapur Sentral 32 -> SDN SUKOLILO 250 -> SDN KOMPLEK KENJERAN II/506 -> Dapur Sentral 32",
-                "muatan_porsi": 784,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 32 -> SDN KOMPLEK KENJERAN II/506 -> Dapur Sentral 32",
+                "muatan_porsi": 416,
+                "waktu_tempuh_menit": 28
+            },
+            {
+                "vehicle_id": 4,
+                "rute": "Dapur Sentral 32 -> SDN SUKOLILO 250 -> SD NEGERI KENJERAN 248 -> Dapur Sentral 32",
+                "muatan_porsi": 753,
+                "waktu_tempuh_menit": 49
             },
             {
                 "vehicle_id": 5,
-                "rute": "Dapur Sentral 32 -> SDN PEGIRIAN I / 47 -> SDN RANGKAH I -> Dapur Sentral 32",
-                "muatan_porsi": 703,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 32 -> SDN BULAK RUKEM I No. 258 -> SD NEGERI TANAH KALIKEDINDING I 251 -> Dapur Sentral 32",
+                "muatan_porsi": 814,
+                "waktu_tempuh_menit": 45
             }
         ]
     },
@@ -1088,28 +1088,28 @@
         "waktu_mulai_masak": "05:07 WIB",
         "rute_kendaraan": [
             {
-                "vehicle_id": 1,
-                "rute": "Dapur Sentral 33 -> SDN DR SUTOMO IX -> SD NEGERI TEGALSARI I321 -> Dapur Sentral 33",
-                "muatan_porsi": 803,
-                "waktu_tempuh_menit": 0
-            },
-            {
                 "vehicle_id": 2,
-                "rute": "Dapur Sentral 33 -> SDN KERTAJAYA IV/210 -> SDN KALIASIN VII/ 286 -> Dapur Sentral 33",
-                "muatan_porsi": 764,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 33 -> SDN KEPUTRAN I/332 -> SDN KERTAJAYA IV/210 -> Dapur Sentral 33",
+                "muatan_porsi": 738,
+                "waktu_tempuh_menit": 48
             },
             {
                 "vehicle_id": 3,
-                "rute": "Dapur Sentral 33 -> SDN KEPUTRAN I/332 -> Dapur Sentral 33",
-                "muatan_porsi": 385,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 33 -> SDN DR SUTOMO IX -> Dapur Sentral 33",
+                "muatan_porsi": 450,
+                "waktu_tempuh_menit": 22
             },
             {
                 "vehicle_id": 4,
-                "rute": "Dapur Sentral 33 -> SD NEGERI KALIASIN V 284 -> SDN TEGALSARI II/322 -> Dapur Sentral 33",
-                "muatan_porsi": 739,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 33 -> SD NEGERI KALIASIN V 284 -> SDN KALIASIN VII/ 286 -> Dapur Sentral 33",
+                "muatan_porsi": 788,
+                "waktu_tempuh_menit": 44
+            },
+            {
+                "vehicle_id": 5,
+                "rute": "Dapur Sentral 33 -> SDN TEGALSARI II/322 -> SD NEGERI TEGALSARI I321 -> Dapur Sentral 33",
+                "muatan_porsi": 715,
+                "waktu_tempuh_menit": 44
             }
         ]
     },
@@ -1122,28 +1122,28 @@
         "waktu_mulai_masak": "04:43 WIB",
         "rute_kendaraan": [
             {
-                "vehicle_id": 2,
-                "rute": "Dapur Sentral 34 -> SDN PETEMON XIII/361 -> SDN PETEMON -> Dapur Sentral 34",
-                "muatan_porsi": 803,
-                "waktu_tempuh_menit": 0
-            },
-            {
                 "vehicle_id": 3,
-                "rute": "Dapur Sentral 34 -> SDN GUNDIH -> Dapur Sentral 34",
-                "muatan_porsi": 419,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 34 -> SDN PETEMON -> SD NEGERI PETEMON IX -> Dapur Sentral 34",
+                "muatan_porsi": 812,
+                "waktu_tempuh_menit": 44
             },
             {
                 "vehicle_id": 4,
-                "rute": "Dapur Sentral 34 -> SDN TEMBOK DUKUH III/85 -> SD NEGERI TEMBOK DUKUH IV86 -> Dapur Sentral 34",
-                "muatan_porsi": 783,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 34 -> SDN TEMBOK DUKUH III/85 -> SDN GUNDIH -> Dapur Sentral 34",
+                "muatan_porsi": 800,
+                "waktu_tempuh_menit": 46
             },
             {
                 "vehicle_id": 5,
-                "rute": "Dapur Sentral 34 -> SDN SIMOMULYO VIII/497 -> SD NEGERI PETEMON IX -> Dapur Sentral 34",
-                "muatan_porsi": 883,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 34 -> SDN PETEMON XIII/361 -> SDN SIMOMULYO VIII/497 -> Dapur Sentral 34",
+                "muatan_porsi": 874,
+                "waktu_tempuh_menit": 44
+            },
+            {
+                "vehicle_id": 6,
+                "rute": "Dapur Sentral 34 -> SD NEGERI TEMBOK DUKUH IV86 -> Dapur Sentral 34",
+                "muatan_porsi": 402,
+                "waktu_tempuh_menit": 22
             }
         ]
     },
@@ -1156,28 +1156,28 @@
         "waktu_mulai_masak": "04:43 WIB",
         "rute_kendaraan": [
             {
-                "vehicle_id": 1,
-                "rute": "Dapur Sentral 35 -> SD NEGERI KALIASIN I280 -> SDN SAWAHAN I/340 -> Dapur Sentral 35",
-                "muatan_porsi": 847,
-                "waktu_tempuh_menit": 0
-            },
-            {
-                "vehicle_id": 2,
-                "rute": "Dapur Sentral 35 -> SD NEGERI BUBUTAN VIII -> SDN BUBUTAN III /71 -> Dapur Sentral 35",
-                "muatan_porsi": 885,
-                "waktu_tempuh_menit": 0
-            },
-            {
                 "vehicle_id": 3,
-                "rute": "Dapur Sentral 35 -> SDN KEDUNGDORO IV/309 -> Dapur Sentral 35",
-                "muatan_porsi": 392,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 35 -> SDN KEDUNGDORO IV/309 -> SD NEGERI KALIASIN I280 -> Dapur Sentral 35",
+                "muatan_porsi": 827,
+                "waktu_tempuh_menit": 46
             },
             {
                 "vehicle_id": 4,
-                "rute": "Dapur Sentral 35 -> SDN KEDUNGDORO I/306 -> SD NEGERI KEDUNGDORO II307 -> Dapur Sentral 35",
-                "muatan_porsi": 765,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 35 -> SDN BUBUTAN III /71 -> SD NEGERI BUBUTAN VIII -> Dapur Sentral 35",
+                "muatan_porsi": 885,
+                "waktu_tempuh_menit": 45
+            },
+            {
+                "vehicle_id": 5,
+                "rute": "Dapur Sentral 35 -> SD NEGERI KEDUNGDORO II307 -> SDN SAWAHAN I/340 -> Dapur Sentral 35",
+                "muatan_porsi": 813,
+                "waktu_tempuh_menit": 43
+            },
+            {
+                "vehicle_id": 6,
+                "rute": "Dapur Sentral 35 -> SDN KEDUNGDORO I/306 -> Dapur Sentral 35",
+                "muatan_porsi": 364,
+                "waktu_tempuh_menit": 22
             }
         ]
     },
@@ -1191,27 +1191,27 @@
         "rute_kendaraan": [
             {
                 "vehicle_id": 1,
-                "rute": "Dapur Sentral 36 -> SDN PACARKELING I / 182 -> SDN MOJO I/220 -> Dapur Sentral 36",
-                "muatan_porsi": 866,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 36 -> SDN PACARKELING I / 182 -> SDN PACARKELING X/191 -> Dapur Sentral 36",
+                "muatan_porsi": 835,
+                "waktu_tempuh_menit": 46
             },
             {
                 "vehicle_id": 2,
-                "rute": "Dapur Sentral 36 -> SD NEGERI MOJO VIII-227 -> SDN MOJO VI / 225 -> Dapur Sentral 36",
-                "muatan_porsi": 752,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 36 -> SD NEGERI MOJO VIII-227 -> Dapur Sentral 36",
+                "muatan_porsi": 385,
+                "waktu_tempuh_menit": 22
             },
             {
-                "vehicle_id": 4,
-                "rute": "Dapur Sentral 36 -> SDN PACARKELING X/191 -> Dapur Sentral 36",
-                "muatan_porsi": 411,
-                "waktu_tempuh_menit": 0
+                "vehicle_id": 3,
+                "rute": "Dapur Sentral 36 -> SDN MOJO I/220 -> SDN MOJO VI / 225 -> Dapur Sentral 36",
+                "muatan_porsi": 809,
+                "waktu_tempuh_menit": 46
             },
             {
-                "vehicle_id": 5,
-                "rute": "Dapur Sentral 36 -> SDN GUBENG I / 204 -> SDN AIRLANGGA I/198 -> Dapur Sentral 36",
+                "vehicle_id": 6,
+                "rute": "Dapur Sentral 36 -> SDN AIRLANGGA I/198 -> SDN GUBENG I / 204 -> Dapur Sentral 36",
                 "muatan_porsi": 752,
-                "waktu_tempuh_menit": 0
+                "waktu_tempuh_menit": 45
             }
         ]
     },
@@ -1224,34 +1224,28 @@
         "waktu_mulai_masak": "05:02 WIB",
         "rute_kendaraan": [
             {
-                "vehicle_id": 1,
-                "rute": "Dapur Sentral 37 -> SDN BABATAN I/456 -> Dapur Sentral 37",
-                "muatan_porsi": 375,
-                "waktu_tempuh_menit": 0
-            },
-            {
-                "vehicle_id": 2,
-                "rute": "Dapur Sentral 37 -> SDN LONTAR 481 -> Dapur Sentral 37",
-                "muatan_porsi": 350,
-                "waktu_tempuh_menit": 0
-            },
-            {
                 "vehicle_id": 3,
-                "rute": "Dapur Sentral 37 -> SDN KANDANGAN I / 121 -> Dapur Sentral 37",
-                "muatan_porsi": 352,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 37 -> SDN LONTAR 481 -> SDN KANDANGAN I / 121 -> Dapur Sentral 37",
+                "muatan_porsi": 702,
+                "waktu_tempuh_menit": 63
             },
             {
                 "vehicle_id": 4,
-                "rute": "Dapur Sentral 37 -> SD NEGERI LIDAH WETAN IV 566 -> SDN BABATAN IV/459 -> Dapur Sentral 37",
-                "muatan_porsi": 875,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 37 -> SDN BABATAN IV/459 -> SDN BABATAN I/456 -> Dapur Sentral 37",
+                "muatan_porsi": 813,
+                "waktu_tempuh_menit": 51
             },
             {
                 "vehicle_id": 5,
-                "rute": "Dapur Sentral 37 -> SD NEGERI LIDAH KULON IV 467 -> SD NEGERI LIDAH WETAN II 462 -> Dapur Sentral 37",
-                "muatan_porsi": 778,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 37 -> SD NEGERI LIDAH WETAN II 462 -> SD NEGERI LIDAH WETAN IV 566 -> Dapur Sentral 37",
+                "muatan_porsi": 795,
+                "waktu_tempuh_menit": 48
+            },
+            {
+                "vehicle_id": 6,
+                "rute": "Dapur Sentral 37 -> SD NEGERI LIDAH KULON IV 467 -> Dapur Sentral 37",
+                "muatan_porsi": 420,
+                "waktu_tempuh_menit": 24
             }
         ]
     },
@@ -1264,28 +1258,28 @@
         "waktu_mulai_masak": "04:54 WIB",
         "rute_kendaraan": [
             {
-                "vehicle_id": 1,
-                "rute": "Dapur Sentral 38 -> SDN KARAH III -> SD NEGERI MARGOREJO V / 407 -> Dapur Sentral 38",
-                "muatan_porsi": 794,
-                "waktu_tempuh_menit": 0
-            },
-            {
-                "vehicle_id": 2,
-                "rute": "Dapur Sentral 38 -> SDN MARGOREJO III/405 -> SDN WONOKROMO III/392 -> Dapur Sentral 38",
-                "muatan_porsi": 789,
-                "waktu_tempuh_menit": 0
-            },
-            {
                 "vehicle_id": 3,
-                "rute": "Dapur Sentral 38 -> SDN MARGOREJO VI -> Dapur Sentral 38",
-                "muatan_porsi": 387,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 38 -> SD NEGERI MARGOREJO I 403 -> Dapur Sentral 38",
+                "muatan_porsi": 409,
+                "waktu_tempuh_menit": 22
             },
             {
                 "vehicle_id": 4,
-                "rute": "Dapur Sentral 38 -> SD NEGERI MARGOREJO I 403 -> SD NEGERI JEMUR WONOSARI I417 -> Dapur Sentral 38",
-                "muatan_porsi": 822,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 38 -> SDN WONOKROMO III/392 -> SDN KARAH III -> Dapur Sentral 38",
+                "muatan_porsi": 788,
+                "waktu_tempuh_menit": 49
+            },
+            {
+                "vehicle_id": 5,
+                "rute": "Dapur Sentral 38 -> SDN MARGOREJO VI -> SD NEGERI JEMUR WONOSARI I417 -> Dapur Sentral 38",
+                "muatan_porsi": 800,
+                "waktu_tempuh_menit": 45
+            },
+            {
+                "vehicle_id": 6,
+                "rute": "Dapur Sentral 38 -> SDN MARGOREJO III/405 -> SD NEGERI MARGOREJO V / 407 -> Dapur Sentral 38",
+                "muatan_porsi": 795,
+                "waktu_tempuh_menit": 47
             }
         ]
     },
@@ -1298,28 +1292,28 @@
         "waktu_mulai_masak": "04:49 WIB",
         "rute_kendaraan": [
             {
-                "vehicle_id": 2,
-                "rute": "Dapur Sentral 39 -> SDN NGAGEL REJO V -> SD NEGERI JAGIR I393 -> Dapur Sentral 39",
-                "muatan_porsi": 888,
-                "waktu_tempuh_menit": 0
+                "vehicle_id": 3,
+                "rute": "Dapur Sentral 39 -> SDN KERTAJAYA -> Dapur Sentral 39",
+                "muatan_porsi": 355,
+                "waktu_tempuh_menit": 28
             },
             {
                 "vehicle_id": 4,
-                "rute": "Dapur Sentral 39 -> SDN NGAGELREJO I/396 -> SDN KERTAJAYA -> Dapur Sentral 39",
-                "muatan_porsi": 718,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 39 -> SD NEGERI JAGIR I393 -> SDN NGAGEL I/394 -> Dapur Sentral 39",
+                "muatan_porsi": 850,
+                "waktu_tempuh_menit": 48
             },
             {
                 "vehicle_id": 5,
-                "rute": "Dapur Sentral 39 -> SD NEGERI NGAGELREJO III398 -> SD NEGERI BARATAJAYA -> Dapur Sentral 39",
-                "muatan_porsi": 823,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 39 -> SDN NGAGEL REJO V -> SD NEGERI BARATAJAYA -> Dapur Sentral 39",
+                "muatan_porsi": 879,
+                "waktu_tempuh_menit": 44
             },
             {
                 "vehicle_id": 6,
-                "rute": "Dapur Sentral 39 -> SDN NGAGEL I/394 -> Dapur Sentral 39",
-                "muatan_porsi": 411,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 39 -> SDN NGAGELREJO I/396 -> SD NEGERI NGAGELREJO III398 -> Dapur Sentral 39",
+                "muatan_porsi": 756,
+                "waktu_tempuh_menit": 43
             }
         ]
     },
@@ -1332,28 +1326,28 @@
         "waktu_mulai_masak": "05:01 WIB",
         "rute_kendaraan": [
             {
-                "vehicle_id": 1,
-                "rute": "Dapur Sentral 40 -> SD NEGERI SAWUNGGALING VII388 -> SD NEGERI PAKIS I368 -> Dapur Sentral 40",
-                "muatan_porsi": 767,
-                "waktu_tempuh_menit": 0
-            },
-            {
-                "vehicle_id": 2,
+                "vehicle_id": 3,
                 "rute": "Dapur Sentral 40 -> SD NEGERI KEPUTRAN VI337 -> SDN GUBENG III/206 -> Dapur Sentral 40",
                 "muatan_porsi": 796,
-                "waktu_tempuh_menit": 0
-            },
-            {
-                "vehicle_id": 3,
-                "rute": "Dapur Sentral 40 -> SDN SAWUNGGALING I / 382 -> Dapur Sentral 40",
-                "muatan_porsi": 444,
-                "waktu_tempuh_menit": 0
+                "waktu_tempuh_menit": 53
             },
             {
                 "vehicle_id": 4,
-                "rute": "Dapur Sentral 40 -> SDN DR SUTOMO V/327 -> SDN PAKIS V/372 -> Dapur Sentral 40",
-                "muatan_porsi": 730,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 40 -> SDN SAWUNGGALING I / 382 -> SD NEGERI SAWUNGGALING VII388 -> Dapur Sentral 40",
+                "muatan_porsi": 827,
+                "waktu_tempuh_menit": 49
+            },
+            {
+                "vehicle_id": 5,
+                "rute": "Dapur Sentral 40 -> SD NEGERI PAKIS I368 -> SDN PAKIS V/372 -> Dapur Sentral 40",
+                "muatan_porsi": 742,
+                "waktu_tempuh_menit": 47
+            },
+            {
+                "vehicle_id": 6,
+                "rute": "Dapur Sentral 40 -> SDN DR SUTOMO V/327 -> Dapur Sentral 40",
+                "muatan_porsi": 372,
+                "waktu_tempuh_menit": 22
             }
         ]
     },
@@ -1366,28 +1360,28 @@
         "waktu_mulai_masak": "05:04 WIB",
         "rute_kendaraan": [
             {
-                "vehicle_id": 2,
-                "rute": "Dapur Sentral 41 -> SDN WONOKUSUMO VI / 45 -> SDN PEGIRIAN II / 495 -> Dapur Sentral 41",
-                "muatan_porsi": 793,
-                "waktu_tempuh_menit": 0
-            },
-            {
                 "vehicle_id": 3,
-                "rute": "Dapur Sentral 41 -> SD NEGERI BULAK BANTENG I263 -> Dapur Sentral 41",
-                "muatan_porsi": 358,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 41 -> SD NEGERI TAMBAK WEDI 508 -> SDN KEDUNG COWEK I No. 253 -> Dapur Sentral 41",
+                "muatan_porsi": 825,
+                "waktu_tempuh_menit": 49
             },
             {
                 "vehicle_id": 4,
-                "rute": "Dapur Sentral 41 -> SD NEGERI TAMBAK WEDI 508 -> SDN KEDUNG COWEK I No. 253 -> Dapur Sentral 41",
-                "muatan_porsi": 825,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 41 -> SDN WONOKUSUMO IV / 43 -> SD NEGERI UJUNG XIII/38 -> Dapur Sentral 41",
+                "muatan_porsi": 739,
+                "waktu_tempuh_menit": 48
             },
             {
                 "vehicle_id": 5,
-                "rute": "Dapur Sentral 41 -> SDN WONOKUSUMO IV / 43 -> SD NEGERI UJUNG XIII/38 -> Dapur Sentral 41",
-                "muatan_porsi": 739,
-                "waktu_tempuh_menit": 0
+                "rute": "Dapur Sentral 41 -> SDN WONOKUSUMO VI / 45 -> SDN PEGIRIAN II / 495 -> Dapur Sentral 41",
+                "muatan_porsi": 793,
+                "waktu_tempuh_menit": 47
+            },
+            {
+                "vehicle_id": 6,
+                "rute": "Dapur Sentral 41 -> SD NEGERI BULAK BANTENG I263 -> Dapur Sentral 41",
+                "muatan_porsi": 358,
+                "waktu_tempuh_menit": 22
             }
         ]
     }
