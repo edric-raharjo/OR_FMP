@@ -1,0 +1,12 @@
+Variabel,Nilai,Satuan,Keterangan
+KAPASITAS_HUB_MAKS,3000,Porsi,Kapasitas maksimal satu Dapur Sentral (SPPG)
+KAPASITAS_KENDARAAN,900,Porsi,Kapasitas maksimal Blind Van (sudah memperhitungkan tray)
+WAKTU_BONGKAR_MUAT,20,Menit,Waktu rata-rata loading/unloading di tiap sekolah
+KECEPATAN_KENDARAAN,30,Km/Jam,Rata-rata kecepatan mobil di dalam kota Surabaya
+TIME_WINDOW_DELIVERY,150,Menit,Batas waktu total pengiriman (dari 10:30 hingga 13:00)
+KECEPATAN_MASAK_PER_JAM,500,Porsi,Kemampuan tim dapur memproduksi makanan per jam
+BIAYA_SEWA_VAN_PER_HARI,300000,IDR,Estimasi biaya sewa Blind Van harian untuk logistik
+BIAYA_BBM_PER_KM,1500,IDR,Estimasi biaya bensin (Asumsi 1 liter = 10km harga Rp15.000)
+GAJI_SUPIR_PER_HARI,150000,IDR,Upah harian untuk driver pengantar
+BIAYA_BAHAN_BAKU_PER_PORSI,15000,IDR,Anggaran bahan baku makanan per siswa (Asumsi umum MBG)
+VOLUME_BOX_CM3,3080,cm3,Volume lunch box dengan asumsi dimensi 28x22x5 cm
